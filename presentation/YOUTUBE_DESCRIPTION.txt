@@ -1,0 +1,15 @@
+Java Backend Frameworks with PostgreSQL — B08 + A05
+
+Prepared with Rana Betül Karahan, student 72546, using disclosed AI assistance and synthetic English narration. This does not imitate either student’s voice. Assigned partner: Eyüp Ensar Demirel, student 74062. No implementation or narration contribution by him is claimed in this recording.
+
+Topics: Java backend frameworks, Spring Boot request flow, relational design, primary/foreign keys, parameterized JDBC SQL, joins, aggregates, indexes, Flyway migrations, transactions, optimistic concurrency and integration testing.
+
+The video presents editable slides and screenshots from actual locally verified application/API runs. It is not a continuous screen capture. Source and reproducible demonstration:
+https://github.com/vistula-team-project-72546/presentation-b08-a05
+
+Editable PowerPoint with full speaker notes:
+https://github.com/vistula-team-project-72546/presentation-b08-a05/blob/main/presentation.pptx
+
+6 integration tests and 13 HTTP checks passed. This does not claim public hosting, a completed Platon submission or a guaranteed grade. Individual assessment must be performed independently without AI.
+
+Voice: Piper en_US-ljspeech-medium; LJ Speech public-domain dataset. Primary technical sources are listed in the repository’s SOURCES.md.
