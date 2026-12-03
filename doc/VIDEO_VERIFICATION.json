@@ -1,0 +1,455 @@
+{
+  "raw_narration_seconds": 6635.717369614513,
+  "narration_tempo_factor": 0.9140106569716959,
+  "measured_video_seconds": 7262.988953,
+  "video_bytes": 107815490,
+  "slide_count": 74,
+  "synthetic_narration": true,
+  "youtube_uploaded": false,
+  "chapters": [
+    {
+      "slide": 1,
+      "title": "Java backends with PostgreSQL",
+      "start_seconds": 0,
+      "duration_seconds": 127.31449226930836
+    },
+    {
+      "slide": 2,
+      "title": "A 120-minute workshop",
+      "start_seconds": 127.31449226930836,
+      "duration_seconds": 79.71922113959685
+    },
+    {
+      "slide": 3,
+      "title": "What we will prove",
+      "start_seconds": 207.03371340890521,
+      "duration_seconds": 75.52748389038287
+    },
+    {
+      "slide": 4,
+      "title": "A backend coordinates application rules",
+      "start_seconds": 282.5611972992881,
+      "duration_seconds": 75.31154591087791
+    },
+    {
+      "slide": 5,
+      "title": "Four Java framework choices",
+      "start_seconds": 357.872743210166,
+      "duration_seconds": 63.485765974459056
+    },
+    {
+      "slide": 6,
+      "title": "Why this example uses Spring Boot",
+      "start_seconds": 421.35850918462506,
+      "duration_seconds": 81.20538252795454
+    },
+    {
+      "slide": 7,
+      "title": "The application has four boundaries",
+      "start_seconds": 502.5638917125796,
+      "duration_seconds": 78.51250890118676
+    },
+    {
+      "slide": 8,
+      "title": "An HTTP request becomes a Java call",
+      "start_seconds": 581.0764006137664,
+      "duration_seconds": 74.28266494970721
+    },
+    {
+      "slide": 9,
+      "title": "Constructor injection makes dependencies explicit",
+      "start_seconds": 655.3590655634736,
+      "duration_seconds": 80.51946188717407
+    },
+    {
+      "slide": 10,
+      "title": "A transaction belongs around a use case",
+      "start_seconds": 735.8785274506477,
+      "duration_seconds": 73.46972196804147
+    },
+    {
+      "slide": 11,
+      "title": "One category can contain many tasks",
+      "start_seconds": 809.3482494186891,
+      "duration_seconds": 74.49860292921217
+    },
+    {
+      "slide": 12,
+      "title": "Identifiers are different from names",
+      "start_seconds": 883.8468523479013,
+      "duration_seconds": 74.24455824744162
+    },
+    {
+      "slide": 13,
+      "title": "A task has explicit constraints",
+      "start_seconds": 958.091410595343,
+      "duration_seconds": 72.32652090007402
+    },
+    {
+      "slide": 14,
+      "title": "Choose deletion behaviour deliberately",
+      "start_seconds": 1030.417931495417,
+      "duration_seconds": 77.53443687637017
+    },
+    {
+      "slide": 15,
+      "title": "Migrations reproduce the database structure",
+      "start_seconds": 1107.952368371787,
+      "duration_seconds": 75.13371463363852
+    },
+    {
+      "slide": 16,
+      "title": "JOIN reconstructs related information",
+      "start_seconds": 1183.0860830054255,
+      "duration_seconds": 79.02059826472785
+    },
+    {
+      "slide": 17,
+      "title": "Combine filters in the database",
+      "start_seconds": 1262.1066812701533,
+      "duration_seconds": 76.91202740603235
+    },
+    {
+      "slide": 18,
+      "title": "LEFT JOIN keeps empty categories visible",
+      "start_seconds": 1339.0187086761857,
+      "duration_seconds": 70.4973991913261
+    },
+    {
+      "slide": 19,
+      "title": "An index is a tradeoff",
+      "start_seconds": 1409.516107867512,
+      "duration_seconds": 69.6590517414833
+    },
+    {
+      "slide": 20,
+      "title": "EXPLAIN describes a plan",
+      "start_seconds": 1479.1751596089953,
+      "duration_seconds": 72.91082366814626
+    },
+    {
+      "slide": 21,
+      "title": "JDBC and JPA expose different abstractions",
+      "start_seconds": 1552.0859832771416,
+      "duration_seconds": 88.71240287427413
+    },
+    {
+      "slide": 22,
+      "title": "Bind values instead of building SQL strings",
+      "start_seconds": 1640.7983861514158,
+      "duration_seconds": 71.20872430028362
+    },
+    {
+      "slide": 23,
+      "title": "A pool reuses database connections",
+      "start_seconds": 1712.0071104516994,
+      "duration_seconds": 74.20645154517604
+    },
+    {
+      "slide": 24,
+      "title": "A successful create returns 201",
+      "start_seconds": 1786.2135619968753,
+      "duration_seconds": 66.24215077166947
+    },
+    {
+      "slide": 25,
+      "title": "A version detects stale edits",
+      "start_seconds": 1852.4557127685448,
+      "duration_seconds": 70.48469695723756
+    },
+    {
+      "slide": 26,
+      "title": "Atomic means all or nothing",
+      "start_seconds": 1922.9404097257823,
+      "duration_seconds": 60.48803872956664
+    },
+    {
+      "slide": 27,
+      "title": "Isolation is a separate consistency question",
+      "start_seconds": 1983.4284484553489,
+      "duration_seconds": 75.38775931540907
+    },
+    {
+      "slide": 28,
+      "title": "Errors are part of the API contract",
+      "start_seconds": 2058.816207770758,
+      "duration_seconds": 73.64755324528083
+    },
+    {
+      "slide": 29,
+      "title": "Run the exact checked application",
+      "start_seconds": 2132.463761016039,
+      "duration_seconds": 80.08758592816415
+    },
+    {
+      "slide": 30,
+      "title": "Create, edit and filter a real task",
+      "start_seconds": 2212.551346944203,
+      "duration_seconds": 73.40621079759883
+    },
+    {
+      "slide": 31,
+      "title": "Inspect the actual HTTP verification",
+      "start_seconds": 2285.957557741802,
+      "duration_seconds": 70.95467961851307
+    },
+    {
+      "slide": 32,
+      "title": "Observe a rejected stale update",
+      "start_seconds": 2356.912237360315,
+      "duration_seconds": 66.85185800791878
+    },
+    {
+      "slide": 33,
+      "title": "Observe rollback after partial progress",
+      "start_seconds": 2423.764095368234,
+      "duration_seconds": 66.68672896476792
+    },
+    {
+      "slide": 34,
+      "title": "Inspect statistics and invalid input",
+      "start_seconds": 2490.450824333002,
+      "duration_seconds": 74.23185601335308
+    },
+    {
+      "slide": 35,
+      "title": "Six tests protect important behaviour",
+      "start_seconds": 2564.682680346355,
+      "duration_seconds": 76.6579827242618
+    },
+    {
+      "slide": 36,
+      "title": "Test with the database you actually use",
+      "start_seconds": 2641.3406630706168,
+      "duration_seconds": 82.78045955493192
+    },
+    {
+      "slide": 37,
+      "title": "Investigate a failure by layer",
+      "start_seconds": 2724.1211226255487,
+      "duration_seconds": 70.37037685044082
+    },
+    {
+      "slide": 38,
+      "title": "Public hosting changes the configuration",
+      "start_seconds": 2794.4914994759893,
+      "duration_seconds": 77.05175198100615
+    },
+    {
+      "slide": 39,
+      "title": "Keep secrets outside the repository",
+      "start_seconds": 2871.543251456995,
+      "duration_seconds": 76.04827548801248
+    },
+    {
+      "slide": 40,
+      "title": "A migration is also an operational change",
+      "start_seconds": 2947.591526945008,
+      "duration_seconds": 77.14066761962582
+    },
+    {
+      "slide": 41,
+      "title": "A reproducible repository is part of the result",
+      "start_seconds": 3024.7321945646336,
+      "duration_seconds": 68.35072163036499
+    },
+    {
+      "slide": 42,
+      "title": "Pull Requests show review and ownership",
+      "start_seconds": 3093.0829161949987,
+      "duration_seconds": 72.75839685908393
+    },
+    {
+      "slide": 43,
+      "title": "Separate the three submission purposes",
+      "start_seconds": 3165.8413130540825,
+      "duration_seconds": 71.2976399389033
+    },
+    {
+      "slide": 44,
+      "title": "Defence exercise: add a priority field",
+      "start_seconds": 3237.1389529929857,
+      "duration_seconds": 70.96738185260159
+    },
+    {
+      "slide": 45,
+      "title": "Defence exercise: explain a failed batch",
+      "start_seconds": 3308.1063348455873,
+      "duration_seconds": 63.434957038104955
+    },
+    {
+      "slide": 46,
+      "title": "Demonstrate the foreign key directly",
+      "start_seconds": 3371.5412918836923,
+      "duration_seconds": 74.48590069512363
+    },
+    {
+      "slide": 47,
+      "title": "Demonstrate the empty-category edge case",
+      "start_seconds": 3446.027192578816,
+      "duration_seconds": 69.22717578247337
+    },
+    {
+      "slide": 48,
+      "title": "Read the project before changing it",
+      "start_seconds": 3515.2543683612894,
+      "duration_seconds": 163.7190951670274
+    },
+    {
+      "slide": 49,
+      "title": "Read the input model as a contract",
+      "start_seconds": 3678.9734635283166,
+      "duration_seconds": 151.80439959198887
+    },
+    {
+      "slide": 50,
+      "title": "A valid shape is not a valid relationship",
+      "start_seconds": 3830.7778631203055,
+      "duration_seconds": 149.00990809251286
+    },
+    {
+      "slide": 51,
+      "title": "Walk through the joined row mapper",
+      "start_seconds": 3979.7877712128184,
+      "duration_seconds": 149.65772203102773
+    },
+    {
+      "slide": 52,
+      "title": "Optional filters need ordered parameters",
+      "start_seconds": 4129.445493243846,
+      "duration_seconds": 148.62884106985703
+    },
+    {
+      "slide": 53,
+      "title": "Creation returns the database identifier",
+      "start_seconds": 4278.074334313703,
+      "duration_seconds": 149.4925929878769
+    },
+    {
+      "slide": 54,
+      "title": "A category name conflict has a clear outcome",
+      "start_seconds": 4427.56692730158,
+      "duration_seconds": 149.97527788324092
+    },
+    {
+      "slide": 55,
+      "title": "Two editors and one accepted version",
+      "start_seconds": 4577.542205184821,
+      "duration_seconds": 137.45087507195308
+    },
+    {
+      "slide": 56,
+      "title": "A missing row and a stale row differ",
+      "start_seconds": 4714.993080256774,
+      "duration_seconds": 143.4209250935609
+    },
+    {
+      "slide": 57,
+      "title": "History belongs to the accepted operation",
+      "start_seconds": 4858.414005350335,
+      "duration_seconds": 144.95789541827267
+    },
+    {
+      "slide": 58,
+      "title": "Trace the batch move loop",
+      "start_seconds": 5003.371900768608,
+      "duration_seconds": 138.65758731036317
+    },
+    {
+      "slide": 59,
+      "title": "Verify rollback after the transaction ends",
+      "start_seconds": 5142.029488078971,
+      "duration_seconds": 135.9139047472413
+    },
+    {
+      "slide": 60,
+      "title": "Compute statistics with an explicit empty case",
+      "start_seconds": 5277.9433928262115,
+      "duration_seconds": 142.92553796410832
+    },
+    {
+      "slide": 61,
+      "title": "An HTTP body may legitimately be empty",
+      "start_seconds": 5420.86893079032,
+      "duration_seconds": 137.53979071057276
+    },
+    {
+      "slide": 62,
+      "title": "Browser state is not database state",
+      "start_seconds": 5558.408721500892,
+      "duration_seconds": 136.9935946447661
+    },
+    {
+      "slide": 63,
+      "title": "Render user text as text",
+      "start_seconds": 5695.402316145658,
+      "duration_seconds": 142.3666396642131
+    },
+    {
+      "slide": 64,
+      "title": "Health should test the dependency it names",
+      "start_seconds": 5837.768955809871,
+      "duration_seconds": 143.2430938163215
+    },
+    {
+      "slide": 65,
+      "title": "Configuration has an environment boundary",
+      "start_seconds": 5981.0120496261925,
+      "duration_seconds": 154.7132111982616
+    },
+    {
+      "slide": 66,
+      "title": "Tests need controlled initial conditions",
+      "start_seconds": 6135.725260824454,
+      "duration_seconds": 135.65986006547075
+    },
+    {
+      "slide": 67,
+      "title": "A migration change crosses several layers",
+      "start_seconds": 6271.385120889925,
+      "duration_seconds": 131.72216749802732
+    },
+    {
+      "slide": 68,
+      "title": "A category rename tests normalization",
+      "start_seconds": 6403.107288387952,
+      "duration_seconds": 141.07101178718335
+    },
+    {
+      "slide": 69,
+      "title": "Debug a parameter mismatch methodically",
+      "start_seconds": 6544.1783001751355,
+      "duration_seconds": 126.47614481946556
+    },
+    {
+      "slide": 70,
+      "title": "Review a real Pull Request",
+      "start_seconds": 6670.654444994601,
+      "duration_seconds": 139.80078837833062
+    },
+    {
+      "slide": 71,
+      "title": "Separate a recording from an assessment",
+      "start_seconds": 6810.455233372932,
+      "duration_seconds": 140.5883268918193
+    },
+    {
+      "slide": 72,
+      "title": "Use a precise final delivery checklist",
+      "start_seconds": 6951.043560264751,
+      "duration_seconds": 143.9417166911905
+    },
+    {
+      "slide": 73,
+      "title": "What this demonstration establishes",
+      "start_seconds": 7094.985276955942,
+      "duration_seconds": 86.00682701341782
+    },
+    {
+      "slide": 74,
+      "title": "Primary references",
+      "start_seconds": 7180.99210396936,
+      "duration_seconds": 79.00789603063933
+    }
+  ]
+}
