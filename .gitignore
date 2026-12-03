@@ -1,0 +1,9 @@
+**/target/
+**/.demo-postgres/
+**/data/
+.env
+.env.*
+!.env.example
+.build/
+node_modules/
+*.log
