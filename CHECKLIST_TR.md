@@ -19,7 +19,7 @@ Advanced Task Manager girdisine çalışan GitHub Pages uygulamasının URL'si; 
 - B08 (72546) + A05 (74062) için ortak içerik hazırlandı.
 - Çalışan Java–PostgreSQL uygulaması, 6 entegrasyon testi ve 13 HTTP kontrolü hazır.
 - 74 slayt, tam konuşma metni ve canlı gösterimlerle 120 dakikalık prova planı var.
-- 120 dakikalık video henüz kaydedilmiş değildir. Plan süresi video süresi sayılmaz.
+- 2 saat 1 dakika 2 saniyelik yapay seslendirmeli video oluşturuldu ve kodu çözülerek kontrol edildi; YouTube yüklemesi henüz tamamlanmadı.
 - Gerçek prova/kayıt, YouTube yayını, düzenlenebilir PPTX'in yayımlanması ve iki ayrı tamamlanmış sunum deposu gerekir.
 - Her öğrenci Platon'a kendi depo bağlantısı + ortak video + ortak PPTX bağlantısı gönderir.
 - Gelişmiş değerlendirme için uygulamanın ve API/veritabanının gereken halka açık dağıtımı ayrıca tamamlanmalı; yerel önizleme bu şartı karşılamaz.

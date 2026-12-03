@@ -6,7 +6,7 @@ Assigned pair: Rana Betül Karahan (72546), Eyüp Ensar Demirel (74062).
 
 ## Status on 3 December 2026
 
-The Spring Boot/PostgreSQL demonstration is implemented and locally verified. Six integration tests and 13 real browser HTTP checks passed. The presentation includes full narration and a 120-minute rehearsal plan, including live work. A completed 120-minute recording, YouTube upload, public Java deployment, individual presentation repositories and Platon submission are still pending. Partner implementation and reciprocal PRs must be completed by the actual partner; team identifiers do not claim those contributions happened.
+The Spring Boot/PostgreSQL demonstration is implemented and locally verified. Six integration tests and 13 real browser HTTP checks passed. The presentation includes full narration and a 120-minute rehearsal plan, including live work. A 2:01:02 slide-and-narration video has been encoded and verified. YouTube upload, public Java deployment, the partner’s presentation repository and Platon submission remain pending. Partner implementation and reciprocal PRs must be completed by the actual partner; team identifiers do not claim those contributions happened.
 
 This is the presentation example and a potential starting point for the separate semester project. It is not the previously submitted basic assignment and does not replace the two advanced laboratory repositories.
 
@@ -14,7 +14,7 @@ This is the presentation example and a potential starting point for the separate
 
 Repository: https://github.com/vistula-team-project-72546/presentation-b08-a05
 
-Editable PowerPoint: [presentation.pptx](presentation.pptx), 74 slides with full speaker notes. The video is being prepared; its YouTube link will be added only after successful upload. This recording is prepared with Rana 72546 using disclosed synthetic narration; no partner implementation or narration is claimed.
+Editable PowerPoint: [presentation.pptx](presentation.pptx), 74 slides with full speaker notes. The 2:01:02 video has been encoded with disclosed synthetic narration and real verification screenshots. Its YouTube link will be added only after successful upload. This recording is prepared with Rana 72546 using disclosed synthetic narration; no partner implementation or narration is claimed.
 
 ## Reproduce the demonstration
 
