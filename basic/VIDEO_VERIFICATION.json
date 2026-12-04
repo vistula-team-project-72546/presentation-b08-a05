@@ -1,0 +1,197 @@
+{
+  "raw_audio_seconds": 2578.657233560091,
+  "narration_tempo_factor": 1.0699822545892492,
+  "measured_video_seconds": 2411.853469,
+  "video_bytes": 36232981,
+  "slide_count": 31,
+  "synthetic_narration": true,
+  "youtube_uploaded": false,
+  "chapters": [
+    {
+      "slide": 1,
+      "title": "Java backends and database basics",
+      "start_seconds": 0,
+      "duration_seconds": 81.65096102329058
+    },
+    {
+      "slide": 2,
+      "title": "The route through the presentation",
+      "start_seconds": 81.65096102329058,
+      "duration_seconds": 70.72438059133661
+    },
+    {
+      "slide": 3,
+      "title": "One familiar example: a task manager",
+      "start_seconds": 152.3753416146272,
+      "duration_seconds": 78.89490200669047
+    },
+    {
+      "slide": 4,
+      "title": "The browser, backend and database",
+      "start_seconds": 231.27024362131766,
+      "duration_seconds": 78.62363635545032
+    },
+    {
+      "slide": 5,
+      "title": "A request asks the server to do something",
+      "start_seconds": 309.89387997676795,
+      "duration_seconds": 67.23047900336326
+    },
+    {
+      "slide": 6,
+      "title": "What a backend framework provides",
+      "start_seconds": 377.1243589801312,
+      "duration_seconds": 81.94392792662997
+    },
+    {
+      "slide": 7,
+      "title": "A library and a framework",
+      "start_seconds": 459.06828690676116,
+      "duration_seconds": 82.58411486355676
+    },
+    {
+      "slide": 8,
+      "title": "Four Java backend framework choices",
+      "start_seconds": 541.652401770318,
+      "duration_seconds": 85.81760142633955
+    },
+    {
+      "slide": 9,
+      "title": "Spring Boot organizes our example",
+      "start_seconds": 627.4700031966576,
+      "duration_seconds": 79.28552454447632
+    },
+    {
+      "slide": 10,
+      "title": "Three layers inside the Java application",
+      "start_seconds": 706.7555277411338,
+      "duration_seconds": 78.55853259915266
+    },
+    {
+      "slide": 11,
+      "title": "The controller receives the HTTP request",
+      "start_seconds": 785.3140603402865,
+      "duration_seconds": 78.88405138064087
+    },
+    {
+      "slide": 12,
+      "title": "The service describes an application operation",
+      "start_seconds": 864.1981117209273,
+      "duration_seconds": 75.66141544390767
+    },
+    {
+      "slide": 13,
+      "title": "The repository reads and writes records",
+      "start_seconds": 939.859527164835,
+      "duration_seconds": 75.30334478427065
+    },
+    {
+      "slide": 14,
+      "title": "Dependency injection supplies required objects",
+      "start_seconds": 1015.1628719491056,
+      "duration_seconds": 83.06154240973946
+    },
+    {
+      "slide": 15,
+      "title": "HTTP methods describe the operation",
+      "start_seconds": 1098.224414358845,
+      "duration_seconds": 82.1717910736717
+    },
+    {
+      "slide": 16,
+      "title": "JSON carries structured values",
+      "start_seconds": 1180.3962054325168,
+      "duration_seconds": 72.73174641051385
+    },
+    {
+      "slide": 17,
+      "title": "The status code describes the outcome",
+      "start_seconds": 1253.1279518430306,
+      "duration_seconds": 78.68874011174795
+    },
+    {
+      "slide": 18,
+      "title": "Validation checks the input",
+      "start_seconds": 1331.8166919547784,
+      "duration_seconds": 77.23475622110065
+    },
+    {
+      "slide": 19,
+      "title": "A relational database stores tables",
+      "start_seconds": 1409.0514481758792,
+      "duration_seconds": 74.29423656165723
+    },
+    {
+      "slide": 20,
+      "title": "Primary keys identify individual records",
+      "start_seconds": 1483.3456847375364,
+      "duration_seconds": 71.33201565011458
+    },
+    {
+      "slide": 21,
+      "title": "Foreign keys connect related tables",
+      "start_seconds": 1554.677700387651,
+      "duration_seconds": 67.89236719238926
+    },
+    {
+      "slide": 22,
+      "title": "Why category validation matters",
+      "start_seconds": 1622.5700675800401,
+      "duration_seconds": 75.4118510447667
+    },
+    {
+      "slide": 23,
+      "title": "SQL reads the records we need",
+      "start_seconds": 1697.981918624807,
+      "duration_seconds": 72.644941402117
+    },
+    {
+      "slide": 24,
+      "title": "JOIN combines related information",
+      "start_seconds": 1770.6268600269239,
+      "duration_seconds": 73.07896644410127
+    },
+    {
+      "slide": 25,
+      "title": "Java can access data through JDBC or JPA",
+      "start_seconds": 1843.7058264710251,
+      "duration_seconds": 89.61532054370191
+    },
+    {
+      "slide": 26,
+      "title": "Follow one task creation request",
+      "start_seconds": 1933.321147014727,
+      "duration_seconds": 79.54593956966687
+    },
+    {
+      "slide": 27,
+      "title": "Stored data survives a page refresh",
+      "start_seconds": 2012.867086584394,
+      "duration_seconds": 77.90749503617627
+    },
+    {
+      "slide": 28,
+      "title": "Testing checks an expected behaviour",
+      "start_seconds": 2090.77458162057,
+      "duration_seconds": 76.42095926738014
+    },
+    {
+      "slide": 29,
+      "title": "Common mistakes to avoid",
+      "start_seconds": 2167.1955408879503,
+      "duration_seconds": 79.30722579657552
+    },
+    {
+      "slide": 30,
+      "title": "Check your understanding",
+      "start_seconds": 2246.502766684526,
+      "duration_seconds": 76.9960424480093
+    },
+    {
+      "slide": 31,
+      "title": "Key ideas and primary references",
+      "start_seconds": 2323.498809132535,
+      "duration_seconds": 86.50119086746479
+    }
+  ]
+}
