@@ -1,90 +1,46 @@
-# Java Backend Frameworks with PostgreSQL
+# Java Backends and Database Basics — 40-Minute Presentation
 
-B08 Java Backend Frameworks + A05 PostgreSQL, SQL and Persistence in Java.
+B08 — Java Backend Frameworks + A05 — PostgreSQL, SQL and Persistence in Java.
 
-Assigned pair: Rana Betül Karahan (72546), Eyüp Ensar Demirel (74062).
+Assigned pair: **Rana Betül Karahan (72546)** and **Eyüp Ensar Demirel (74062)**.
 
-## Status on 3 December 2026
+## Selected presentation version
 
-The Spring Boot/PostgreSQL demonstration is implemented and locally verified. Six integration tests and 13 real browser HTTP checks passed. The presentation includes full narration and a 120-minute rehearsal plan, including live work. A 2:01:02 slide-and-narration video has been encoded and verified. YouTube upload, public Java deployment, the partner’s presentation repository and Platon submission remain pending. Partner implementation and reciprocal PRs must be completed by the actual partner; team identifiers do not claim those contributions happened.
+The selected version is the **31-slide basic presentation**. Its English slide-and-narration video measures **40:11.853**, approximately **40 minutes 12 seconds**. The PowerPoint contains the complete English narration in native speaker notes. The older 74-slide advanced version is retained as a separate archive.
 
-This is the presentation example and a potential starting point for the separate semester project. It is not the previously submitted basic assignment and does not replace the two advanced laboratory repositories.
+## Presentation links
 
-## Published presentation files
+- Student repository: https://github.com/vistula-team-project-72546/presentation-b08-a05
+- Editable PowerPoint: https://github.com/vistula-team-project-72546/presentation-b08-a05/blob/main/basic/presentation.pptx
+- Shared YouTube video: **upload pending: YouTube requires phone verification for videos longer than 15 minutes. No video URL has been created.**
 
-Repository: https://github.com/vistula-team-project-72546/presentation-b08-a05
+## English materials
 
-Editable PowerPoint: [presentation.pptx](presentation.pptx), 74 slides with full speaker notes. The 2:01:02 video has been encoded with disclosed synthetic narration and real verification screenshots. Its YouTube link will be added only after successful upload. This recording is prepared with Rana 72546 using disclosed synthetic narration; no partner implementation or narration is claimed.
+- [Full English narration and sources](basic/Speaker_Notes_English.md)
+- [Video chapter positions](basic/VIDEO_CHAPTERS.md)
+- [Editable slide content](basic/slides.json)
+- [Primary technical references](basic/SOURCES.md)
+- [Measured video metadata](basic/VIDEO_VERIFICATION.json)
 
-## Reproduce the demonstration
+## Scope
 
-Prerequisites: a full Java 21 JDK, Maven 3.9.x, and Internet access for the first dependency download. Tested with Java 21.0.13, Maven 3.9.11, Spring Boot 3.5.16 and PostgreSQL 17.12. The test binary launcher needs a supported OS/architecture and cannot run PostgreSQL as root. The test library downloads native PostgreSQL binaries through Maven.
+The presentation explains the browser, Java backend and PostgreSQL; Java framework approaches; controller, service and repository responsibilities; dependency injection; HTTP methods, JSON and validation; tables, primary and foreign keys; simple SELECT and JOIN queries; and JDBC/JPA basics. Small examples are illustrative. No framework performance ranking is claimed.
 
-```bash
-cd examples/backend
-mvn verify
-mvn test-compile exec:java -Dexec.mainClass=pl.vistula.tasks.DemoLauncher -Dexec.classpathScope=test
-```
+The repository also contains a runnable Spring Boot/PostgreSQL example in `examples/`. Its advanced features are supplementary material, not additional claims about the scope of the selected basic recording. The previous setup and verification materials remain under `doc/`, `examples/` and `presentation/`.
 
-Open http://127.0.0.1:8080/ and http://127.0.0.1:8080/api-checks.html. The launcher starts a real PostgreSQL server and keeps demonstration data in `.demo-postgres` under the current directory. Stop it with Ctrl+C. Start again from the same directory to reuse that database. The automated test database is separate and disposable.
+## AI assistance and actual contributions
 
-The API console creates a temporary verification task, performs success and failure requests, then deletes that task. It does not erase existing tasks.
+The presentation draft and English synthetic narration were prepared with Rana 72546 using AI assistance. The synthetic voice is disclosed in the presentation. Eyüp 74062 is the assigned partner; his identifier does not claim that he has authored, reviewed or narrated this material. His actual review and contribution remain unconfirmed.
 
-## Use an existing PostgreSQL server
+Proposed division: Rana reviews slides 1–18, and Eyüp reviews slides 19–31. This is a working division, not a statement that both reviews have happened. Both students should understand the full application story and prepare independently for individual questions.
 
-Create a separate empty demonstration database. Supply credentials only through environment variables. `.env.example` documents the variables; Spring does not automatically load a `.env` file. Export them in your shell or configure the hosting platform.
+## Submission status
 
-```bash
-cd examples/backend
-export DB_URL='jdbc:postgresql://localhost:5432/vistula_tasks'
-export DB_USER='your_database_user'
-export DB_PASSWORD='your_database_password'
-mvn package
-java -jar target/tasks-postgresql-1.0.0.jar
-```
+The basic PowerPoint is published. The shared final YouTube link, the partner's complete presentation repository and each student's individual Platon submission remain separate outstanding steps. Rana will submit her own required links in Platon. This repository does not certify that the partner's work or either submission is complete.
 
-Flyway applies `V1__task_categories.sql` automatically. Do not separately execute `examples/database/schema.sql` against the same initialized database. That file is a reference copy. Use the managed database provider's documented TLS settings when connecting remotely.
+## Archived advanced version
 
-## Architecture
+- [Previous 74-slide PowerPoint](presentation.pptx)
+- [Previous presentation source and notes](presentation/)
 
-Static browser GUI → Spring MVC controller → transactional service → JdbcTemplate repository → PostgreSQL.
-
-`categories` has one-to-many `tasks`; each task has one-to-many `task_events`. Required titles, unique category names, foreign keys and nonnegative versions are enforced in the schema. `tasks.category_id` is indexed. Events are deleted with their task and are not an immutable audit log.
-
-Task updates match both ID and version. A stale write returns 409. Task creation and event insertion share a transaction. The batch move use case rolls back all earlier moves and events when a later item fails.
-
-## Files
-
-- `examples/backend`: runnable Java application and tests
-- `examples/database`: migration reference and query exercises
-- `doc`: actual browser screenshots, test report and verification details
-- `presentation`: editable slide content, complete speaker script, run of show and practice questions
-- `CHECKLIST_TR.md`: assignment deadlines, owners and outstanding delivery steps
-- `SOURCES.md`: primary technical and course sources
-- `CONTRIBUTIONS.md`: truthful ownership and partner handoff
-
-## API
-
-| Method | Path | Purpose |
-|---|---|---|
-| GET | `/api/info` | Application name, version and assigned student IDs |
-| GET | `/api/health` | Check a real database query |
-| GET, POST | `/api/categories` | List or create categories |
-| GET | `/api/tasks?categoryId=1&completed=false` | Optional combined filters |
-| GET | `/api/tasks/{id}` | Find a task |
-| POST | `/api/tasks` | Create, 201 and Location |
-| PUT | `/api/tasks/{id}` | Update full editable fields using the current version |
-| DELETE | `/api/tasks/{id}` | Delete, 204 |
-| GET | `/api/tasks/statistics` | Dynamic totals and category statistics |
-| GET | `/api/tasks/{id}/events` | Existing task's action history |
-| POST | `/api/tasks/move` | Atomically move a batch to another category |
-
-Use identifiers returned by the API, rather than assuming a category or task has ID 1. See `doc/API_EXAMPLES.md`.
-
-## Limits
-
-No authentication or authorization is implemented. Use fictional demonstration data only. There is no pagination, load benchmark, immutable auditing or production availability claim. Local preview is not public hosting. Docker deployment configuration is provided as a starting point and has not been built in this environment, which has no Docker engine.
-
-## Presentation submission
-
-Each student needs their own complete public presentation repository. Both copies must include the same video URL and editable PPTX URL in the README. Those links are intentionally not invented here: add them after actual publication and verify that they open without your private session. The shared recording must be measured and meet the advanced 120-minute requirement. Each student submits their own repository, shared video and editable PowerPoint links individually in Platon.
+Use the links under **Presentation links** for the selected 40-minute version.
