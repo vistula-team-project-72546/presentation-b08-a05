@@ -1,8 +1,7 @@
 {
-  "raw_audio_seconds": 2578.657233560091,
-  "narration_tempo_factor": 1.0699822545892492,
+  "raw_audio_seconds": 2582.6162358276642,
   "measured_video_seconds": 2411.853469,
-  "video_bytes": 36232981,
+  "video_bytes": 36198376,
   "slide_count": 31,
   "synthetic_narration": true,
   "youtube_uploaded": false,
@@ -193,5 +192,11 @@
       "start_seconds": 2323.498809132535,
       "duration_seconds": 86.50119086746479
     }
-  ]
+  ],
+  "revision": "Updated opening narration and title slide",
+  "intro_narration_tempo_factor": 1.1184683502135437,
+  "sha256": "39ccf8ffa1642e013262006bd8cd68155f310b8311abe4a1db78c3c833fc0c8d",
+  "full_decode_passed": true,
+  "unchanged_segments": 30,
+  "body_narration_tempo_factor": 1.0699822545892492
 }

@@ -5,9 +5,9 @@
     "points": [
       "A beginner’s introduction",
       "Rana Betül Karahan, 72546",
-      "Assigned partner: Eyüp Ensar Demirel, 74062"
+      "Eyüp Ensar Demirel, 74062"
     ],
-    "notes": "Welcome. This presentation introduces Java backend frameworks and the database ideas that support a small web application. We will use a task manager as a familiar example. A user writes a task, chooses a category and later marks the task complete. Following those simple actions will help us understand what a browser does, what the Java backend does and what PostgreSQL stores. The presentation combines an introduction to Java backend frameworks with basic relational database concepts. It does not attempt to cover advanced concurrency or database administration. The material was prepared with Rana Betül Karahan, student seven two five four six, using AI assistance. The assigned partner is Eyüp Ensar Demirel, student seven four zero six two. His identifier records the assigned pair and does not claim that he created or narrated this material. The English narration uses a synthetic voice. We will explain each technical term with a small example.",
+    "notes": "Welcome to Java Backends and Database Basics. The team members listed on the opening slide are Rana Betül Karahan, student seven two five four six, and Eyüp Ensar Demirel, student seven four zero six two. This presentation introduces Java backend frameworks and the database ideas that support a small web application. We will use a task manager as a familiar example. A user writes a task, chooses a category and later marks the task complete. Following these actions will help us understand how the browser communicates with a Java backend and how PostgreSQL stores the resulting records. We will examine request routing, dependency injection and the responsibilities of the controller, service and repository. We will then connect those ideas to tables, primary keys, foreign keys and simple SQL queries. Each section uses short examples so that the path from a user action to a stored record remains clear. This recording uses AI-generated English narration. Let us begin with the structure of the application.",
     "kind": "cover",
     "example": null,
     "number": 1,
