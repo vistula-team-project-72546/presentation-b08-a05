@@ -12,7 +12,7 @@ The selected version is the **31-slide basic presentation**. Its English slide-a
 
 - Student repository: https://github.com/vistula-team-project-72546/presentation-b08-a05
 - Editable PowerPoint: https://github.com/vistula-team-project-72546/presentation-b08-a05/blob/main/basic/presentation.pptx
-- Shared YouTube video: **upload pending: YouTube requires phone verification for videos longer than 15 minutes. No video URL has been created.**
+- Shared YouTube video: https://youtu.be/XQOb65Zfcd8
 
 ## English materials
 
@@ -30,13 +30,14 @@ The repository also contains a runnable Spring Boot/PostgreSQL example in `examp
 
 ## AI assistance and actual contributions
 
-The presentation draft and English synthetic narration were prepared with Rana 72546 using AI assistance. The synthetic voice is disclosed in the presentation. Eyüp 74062 is the assigned partner; his identifier does not claim that he has authored, reviewed or narrated this material. His actual review and contribution remain unconfirmed.
+- Rana Betül Karahan (72546): prepared and coordinated the presentation materials and English synthetic narration with AI assistance, and published the editable slides and supporting materials in this repository.
+- Eyüp Ensar Demirel (74062): uploaded the shared presentation recording to YouTube and supplied the published recording link.
 
-Proposed division: Rana reviews slides 1–18, and Eyüp reviews slides 19–31. This is a working division, not a statement that both reviews have happened. Both students should understand the full application story and prepare independently for individual questions.
+The recording uses AI-generated English narration, as disclosed in the presentation. Both students should understand the full presentation and prepare independently for individual questions.
 
 ## Submission status
 
-The basic PowerPoint is published. The shared final YouTube link, the partner's complete presentation repository and each student's individual Platon submission remain separate outstanding steps. Rana will submit her own required links in Platon. This repository does not certify that the partner's work or either submission is complete.
+The basic PowerPoint is published, and the shared YouTube recording link is included above. Eyüp's complete repository copy and each student's individual Platon submission remain to be confirmed. Every student must submit their own repository URL, the shared YouTube URL and the editable PowerPoint URL individually.
 
 ## Archived advanced version
 
