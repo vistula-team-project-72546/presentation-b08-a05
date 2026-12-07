@@ -30,8 +30,12 @@ The repository also contains a runnable Spring Boot/PostgreSQL example in `examp
 
 ## AI assistance and actual contributions
 
-- Rana Betül Karahan (72546): prepared and coordinated the presentation materials and English synthetic narration with AI assistance, and published the editable slides and supporting materials in this repository.
-- Eyüp Ensar Demirel (74062): uploaded the shared presentation recording to YouTube and supplied the published recording link.
+| Work area | Contributor |
+|---|---|
+| Presentation coordination and AI-assisted material preparation | Rana Betül Karahan (72546) |
+| PowerPoint, full English speaker notes and synthetic narration alignment | Rana Betül Karahan (72546), with AI assistance |
+| GitHub publication, repository organisation and submission-link documentation | Rana Betül Karahan (72546) |
+| Shared recording upload and YouTube publication | Eyüp Ensar Demirel (74062) |
 
 The recording uses AI-generated English narration, as disclosed in the presentation. Both students should understand the full presentation and prepare independently for individual questions.
 
