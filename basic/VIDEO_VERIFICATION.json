@@ -4,7 +4,7 @@
   "video_bytes": 36198376,
   "slide_count": 31,
   "synthetic_narration": true,
-  "youtube_uploaded": false,
+  "youtube_uploaded": true,
   "chapters": [
     {
       "slide": 1,
@@ -198,5 +198,8 @@
   "sha256": "39ccf8ffa1642e013262006bd8cd68155f310b8311abe4a1db78c3c833fc0c8d",
   "full_decode_passed": true,
   "unchanged_segments": 30,
-  "body_narration_tempo_factor": 1.0699822545892492
+  "body_narration_tempo_factor": 1.0699822545892492,
+  "youtube_url": "https://youtu.be/XQOb65Zfcd8",
+  "youtube_upload_reported_by": "Rana Betül Karahan",
+  "youtube_uploader": "Eyüp Ensar Demirel (74062)"
 }
